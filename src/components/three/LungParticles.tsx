@@ -1,4 +1,4 @@
-import { useRef, useMemo, useEffect } from 'react'
+import { useRef, useMemo, useEffect, useState } from 'react'
 import { Canvas, useFrame } from '@react-three/fiber'
 import * as THREE from 'three'
 
@@ -60,13 +60,13 @@ function Particles() {
 
 export function LungParticles() {
   const containerRef = useRef<HTMLDivElement>(null)
+  const [frameloop, setFrameloop] = useState<'always' | 'never'>('always')
 
   useEffect(() => {
     if (!containerRef.current) return
     const observer = new IntersectionObserver(
-      () => {
-        // IntersectionObserver wired — canvas naturally pauses when off-screen
-        // via R3F's built-in frameloop handling
+      ([entry]) => {
+        setFrameloop(entry.isIntersecting ? 'always' : 'never')
       },
       { threshold: 0 },
     )
@@ -77,6 +77,7 @@ export function LungParticles() {
   return (
     <div ref={containerRef} className="absolute inset-0 pointer-events-none">
       <Canvas
+        frameloop={frameloop}
         camera={{ position: [0, 0, 4], fov: 60 }}
         gl={{ antialias: false, alpha: true }}
         dpr={[1, 1.5]}
