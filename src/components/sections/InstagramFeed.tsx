@@ -7,7 +7,7 @@ const FALLBACK_POSTS: InstagramPost[] = Array.from({ length: 9 }, (_, i) => ({
   id: String(i),
   media_type: 'IMAGE' as const,
   media_url: '',
-  permalink: 'https://instagram.com/spirarepneumologia',
+  permalink: 'https://www.instagram.com/spirarepneumologia/',
   timestamp: new Date().toISOString(),
 }))
 
@@ -25,7 +25,10 @@ export function InstagramFeed() {
             </p>
           </RevealItem>
           <RevealItem>
-            <h2 className="text-4xl md:text-5xl font-black text-[#0D1F17]">
+            <h2
+              className="text-4xl md:text-5xl text-[#0D1F17]"
+              
+            >
               Conteúdo educativo
             </h2>
           </RevealItem>
@@ -80,7 +83,7 @@ export function InstagramFeed() {
 
         <div className="text-center mt-10">
           <a
-            href="https://instagram.com/spirarepneumologia"
+            href="https://www.instagram.com/spirarepneumologia/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-[#1B4332] font-semibold hover:underline"

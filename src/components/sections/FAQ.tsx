@@ -79,7 +79,10 @@ export function FAQ() {
             </p>
           </RevealItem>
           <RevealItem>
-            <h2 className="text-4xl md:text-5xl font-black text-[#0D1F17]">
+            <h2
+              className="text-4xl md:text-5xl text-[#0D1F17]"
+              
+            >
               Perguntas & Respostas
             </h2>
           </RevealItem>

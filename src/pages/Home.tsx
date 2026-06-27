@@ -3,7 +3,7 @@ import { Hero } from '@/components/sections/Hero'
 import { About } from '@/components/sections/About'
 import { Specialties } from '@/components/sections/Specialties'
 import { Stats } from '@/components/sections/Stats'
-import { InstagramFeed } from '@/components/sections/InstagramFeed'
+import { HowItWorks } from '@/components/sections/HowItWorks'
 import { Testimonials } from '@/components/sections/Testimonials'
 import { FAQ } from '@/components/sections/FAQ'
 import { CTAFinal } from '@/components/sections/CTAFinal'
@@ -51,7 +51,7 @@ export default function Home() {
       <About />
       <Specialties />
       <Stats />
-      <InstagramFeed />
+      <HowItWorks />
       <Testimonials />
       <FAQ />
       <CTAFinal />

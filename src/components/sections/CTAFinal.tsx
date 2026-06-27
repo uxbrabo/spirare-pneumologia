@@ -11,15 +11,18 @@ export function CTAFinal() {
       <div className="relative max-w-4xl mx-auto px-6 text-center">
         <SectionReveal>
           <RevealItem>
-            <p className="text-[#D4A017] font-semibold text-sm uppercase tracking-widest mb-6">
+            <p className="text-[#D4A017] font-medium text-xs uppercase tracking-[0.3em] mb-6">
               Cuide da sua respiração
             </p>
           </RevealItem>
           <RevealItem>
-            <h2 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-8">
+            <h2
+              className="text-5xl md:text-7xl lg:text-8xl text-white leading-tight mb-8"
+              
+            >
               Cada respiração
               <br />
-              <span className="text-[#D4A017]">importa.</span>
+              <em className="text-[#D4A017] not-italic">importa.</em>
             </h2>
           </RevealItem>
           <RevealItem>
@@ -34,8 +37,8 @@ export function CTAFinal() {
             </div>
           </RevealItem>
           <RevealItem>
-            <p className="text-white/40 text-sm mt-8">
-              📍 Recife, PE — 📱 (81) 9 8445-3117
+            <p className="text-white/40 mt-8 tracking-widest uppercase" >
+              Recife, PE — (81) 9 8445-3117
             </p>
           </RevealItem>
         </SectionReveal>

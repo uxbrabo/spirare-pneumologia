@@ -23,19 +23,17 @@ export function WhatsAppButton({
         rel="noopener noreferrer"
         aria-label="Agendar consulta via WhatsApp"
         className={cn(
-          'fixed bottom-6 right-6 z-50 flex items-center gap-2',
-          'bg-[#25D366] text-white rounded-full px-5 py-3 shadow-lg',
-          'font-semibold text-sm',
+          'fixed bottom-6 right-6 z-50 flex items-center justify-center',
+          'bg-[#25D366] text-white rounded-full w-14 h-14 shadow-xl',
           className,
         )}
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}
         transition={{ delay: 1.5, type: 'spring', stiffness: 200 }}
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.95 }}
+        whileHover={{ scale: 1.08 }}
+        whileTap={{ scale: 0.93 }}
       >
-        <WhatsAppIcon />
-        {label}
+        <WhatsAppIcon size={26} />
       </motion.a>
     )
   }

@@ -6,24 +6,26 @@ export function Footer() {
     <footer className="bg-[#0D1F17] text-white/70 py-16 px-6">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
         <div className="md:col-span-2">
-          <p className="text-white font-black text-2xl mb-3">
-            Spir<span className="text-[#D4A017]">are</span>{' '}
-            <span className="font-light text-lg">Pneumologia</span>
-          </p>
+          <img
+            src="/logo.svg"
+            alt="Spirare Pneumologia"
+            className="h-14 w-auto mb-3"
+            style={{ filter: 'brightness(0) invert(1)', opacity: 0.85 }}
+          />
           <p className="text-sm leading-relaxed mb-4">
             Cuidados de vida em cada respiração.
             <br />
             Dr. Dimas Marano Angelo — CRM/PE
           </p>
-          <p className="text-sm">
-            📍 Recife, Pernambuco
+          <p className="text-sm leading-loose">
+            Recife, Pernambuco
             <br />
-            📱 (81) 9 8445-3117
+            (81) 9 8445-3117
           </p>
         </div>
 
         <div>
-          <p className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">
+          <p className="text-white font-medium mb-4 text-xs uppercase tracking-[0.25em]">
             Especialidades
           </p>
           <ul className="space-y-2">
@@ -41,7 +43,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="text-white font-semibold mb-4 text-sm uppercase tracking-wider">
+          <p className="text-white font-medium mb-4 text-xs uppercase tracking-[0.25em]">
             Links
           </p>
           <ul className="space-y-2 text-sm">
@@ -50,7 +52,7 @@ export function Footer() {
             <li><a href="/#depoimentos" className="hover:text-white transition-colors">Depoimentos</a></li>
             <li>
               <a
-                href="https://instagram.com/spirarepneumologia"
+                href="https://www.instagram.com/spirarepneumologia/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-white transition-colors"

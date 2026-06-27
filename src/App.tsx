@@ -19,11 +19,10 @@ function AppInner() {
       if (el) {
         setTimeout(() => el.scrollIntoView({ behavior: 'smooth' }), 100)
       }
-    } else if (location.pathname === '/') {
-      // no hash — scroll to top on home navigation
-      setTimeout(() => window.scrollTo({ top: 0, behavior: 'smooth' }), 50)
+    } else {
+      window.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior })
     }
-  }, [location])
+  }, [location.pathname])
 
   return (
     <>

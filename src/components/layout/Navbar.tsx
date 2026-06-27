@@ -36,13 +36,13 @@ export function Navbar() {
       transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-3">
-          <span className="text-white font-black text-xl tracking-tight">
-            Spir<span className="text-[#D4A017]">are</span>
-          </span>
-          <span className="text-white/60 text-xs font-light hidden sm:block">
-            Pneumologia
-          </span>
+        <Link to="/" className="flex items-center">
+          <img
+            src="/logo.svg"
+            alt="Spirare Pneumologia"
+            className="h-11 w-auto"
+            style={{ filter: 'brightness(0) invert(1)' }}
+          />
         </Link>
 
         <nav className="hidden md:flex items-center gap-8">
