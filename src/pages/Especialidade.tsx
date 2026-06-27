@@ -86,19 +86,22 @@ export default function Especialidade() {
               </RevealItem>
             </SectionReveal>
 
+            <motion.p
+              variants={staggerItem}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true }}
+              className="mt-12 font-bold text-[#0D1F17] text-lg mb-4"
+            >
+              Sinais e sintomas:
+            </motion.p>
             <motion.ul
-              className="mt-12 space-y-3"
+              className="space-y-3"
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"
               viewport={{ once: true }}
             >
-              <motion.p
-                variants={staggerItem}
-                className="font-bold text-[#0D1F17] text-lg mb-4"
-              >
-                Sinais e sintomas:
-              </motion.p>
               {especialidade.sintomas.map((s) => (
                 <motion.li
                   key={s}
