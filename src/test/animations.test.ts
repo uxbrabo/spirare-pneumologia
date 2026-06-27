@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest'
+import type { TargetAndTransition } from 'framer-motion'
 import { fadeUp, fadeIn, staggerContainer, staggerItem } from '@/lib/animations'
 
 describe('animation variants', () => {
@@ -15,7 +16,8 @@ describe('animation variants', () => {
   })
 
   it('staggerContainer children delay', () => {
-    expect(staggerContainer.visible.transition).toHaveProperty('staggerChildren')
+    const visible = staggerContainer.visible as TargetAndTransition
+    expect(visible.transition).toHaveProperty('staggerChildren')
   })
 
   it('staggerItem is a valid variant', () => {
