@@ -1,11 +1,37 @@
-function App() {
+import { lazy, Suspense } from 'react'
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
+import { Navbar } from '@/components/layout/Navbar'
+import { Footer } from '@/components/layout/Footer'
+import { WhatsAppButton } from '@/components/shared/WhatsAppButton'
+import { useSmoothScroll } from '@/hooks/useSmoothScroll'
+
+const Home = lazy(() => import('@/pages/Home'))
+const Especialidade = lazy(() => import('@/pages/Especialidade'))
+
+function AppInner() {
+  useSmoothScroll()
   return (
-    <main className="min-h-screen bg-bg flex items-center justify-center">
-      <h1 className="text-4xl font-bold text-primary">
-        Spirare Pneumologia
-      </h1>
-    </main>
+    <>
+      <Navbar />
+      <WhatsAppButton variant="floating" />
+      <main>
+        <Suspense fallback={<div className="min-h-screen bg-[#1B4332]" />}>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/especialidades/:slug" element={<Especialidade />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </Suspense>
+      </main>
+      <Footer />
+    </>
   )
 }
 
-export default App
+export default function App() {
+  return (
+    <BrowserRouter>
+      <AppInner />
+    </BrowserRouter>
+  )
+}

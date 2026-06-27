@@ -3,8 +3,11 @@ import { render, screen } from '@testing-library/react'
 import App from '../App'
 
 describe('App', () => {
-  it('renders Spirare heading', () => {
+  it('renders the App shell with Navbar and floating WhatsApp button', () => {
     render(<App />)
-    expect(screen.getByText('Spirare Pneumologia')).toBeInTheDocument()
+    // Floating WhatsApp button is rendered by App (not inside lazy pages)
+    expect(screen.getByLabelText('Agendar consulta via WhatsApp')).toBeInTheDocument()
+    // Navbar renders navigation links — "Início" appears only in Navbar
+    expect(screen.getByText('Início')).toBeInTheDocument()
   })
 })

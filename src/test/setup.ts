@@ -11,3 +11,31 @@ Object.defineProperty(window, 'IntersectionObserver', {
   configurable: true,
   value: mockIntersectionObserver,
 })
+
+// Mock matchMedia — not available in jsdom but required by gsap/ScrollTrigger
+Object.defineProperty(window, 'matchMedia', {
+  writable: true,
+  configurable: true,
+  value: (query: string) => ({
+    matches: false,
+    media: query,
+    onchange: null,
+    addListener: () => {},
+    removeListener: () => {},
+    addEventListener: () => {},
+    removeEventListener: () => {},
+    dispatchEvent: () => false,
+  }),
+})
+
+// Mock ResizeObserver — not available in jsdom but used by Lenis
+const mockResizeObserver = class {
+  observe() {}
+  unobserve() {}
+  disconnect() {}
+}
+Object.defineProperty(window, 'ResizeObserver', {
+  writable: true,
+  configurable: true,
+  value: mockResizeObserver,
+})
